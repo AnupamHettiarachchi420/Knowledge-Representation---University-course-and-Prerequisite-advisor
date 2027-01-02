@@ -4,7 +4,7 @@ module(intoMaths,   1, 'Introductory Mathematics').
 module(disMaths,    1, 'Discrete Mathematics').
 module(programming, 1, 'Fundamentals of Programming').
 module(cso,         1, 'Computer System Organization').
-module(introSE,     1, 'Intro to Software Engineering').
+module(se,          1, 'Intro to Software Engineering').
 module(oop,         2, 'Object Oriented Programming').
 module(dbms,        2, 'Database Management System').
 module(dsa,         2, 'Data Structures & Algorithms').
@@ -39,3 +39,17 @@ prereq(mathsforCom, algebra).
 prereq(cg, mathsforCom).
 prereq(cg, oop).
 prereq(de, mathsforCom).
+
+
+% ---------- Systems, software engineering and web ----------
+prereq(csa, cso).
+prereq(os, cso).
+prereq(rad, se).
+prereq(ooad, oop).
+prereq(ooad, se).
+prereq(sadp, ooad).
+prereq(sqa, ooad).
+prereq(webTech, oop).
+prereq(webTech, dbms).
+prereq(sowa, webTech).
+prereq(sowa, dbms).
